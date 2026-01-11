@@ -38,15 +38,15 @@ require 'quus'
 
 # Using the ⊕ operator (Kripke's notation)
 68 ⊕ 57  # => 5
-2 ⊕ 3    # => 5
+2 ⊕ 4    # => 6
 
 # Using the method form
 68.quus(57)  # => 5
-2.quus(3)    # => 5
+2.quus(4)    # => 6
 
 # Using the module method
 Quus.quus(68, 57)  # => 5
-Quus.quus(2, 3)    # => 5
+Quus.quus(2, 4)    # => 6
 ```
 
 ### Kripke's Famous Example
@@ -84,7 +84,7 @@ For a dramatic demonstration of the indistinguishability between "plus" and "quu
 # WARNING: This modifies Integer#+ globally within the block!
 Quus.change_game do
   68 + 57  # => 5 (plus becomes quus!)
-  2 + 3    # => 5
+  2 + 4    # => 6
 end
 
 68 + 57  # => 125 (back to normal)
